@@ -62,4 +62,4 @@ We wanted to start with the pop-up in another component. We started with HTML an
 
 ## Pop up result with little styling
 
-![image](https://github.com/Juul03/BrassiToL/assets/118166691/48aa4302-39c3-45a2-9817-c01c2c8e813b)
+![image](https://github.com/Juul03/BrassiToL/assets/118166691/5a641100-88c4-4cb8-bb3e-3571284ac12d)
