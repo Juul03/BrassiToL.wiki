@@ -17,7 +17,7 @@ img src= "https://prod-files-secure.s3.us-west-2.amazonaws.com/f6543537-f282-42a
 
 ***→**  Proberen om de lijnen recht te krijgen in een hoek, was nog geen succes…*
 
-img src= "https://prod-files-secure.s3.us-west-2.amazonaws.com/f6543537-f282-42a4-b7cc-58643afb81ab/fcee105f-59f9-414f-acde-f53290f6a760/Untitled.png" alt="" width=40%"
+img src= "https://prod-files-secure.s3.us-west-2.amazonaws.com/f6543537-f282-42a4-b7cc-58643afb81ab/fcee105f-59f9-414f-acde-f53290f6a760/Untitled.png" alt="" width="40%"
 
 We found out at the end of the week that we had so much trouble with plotting the tree because the newick file did not work because the file was adapted
 
