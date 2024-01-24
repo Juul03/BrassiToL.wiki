@@ -9,7 +9,7 @@
 ## Trying to plot the tree
 **→**  *Jeej! De eerste plot is er. Maar wel een beetje wonky lijntjes en gekke fill.*
 
-<img src ="https://github.com/Juul03/BrassiToL/assets/116149324/dbc1e46b-4d30-4d17-961f-4c7c2fd4d243" alt="" width="40%" />
+<img src ="https://github.com/Juul03/BrassiToL/assets/116149324/cb01435f-3c85-4151-8588-bfec99129855" alt="" width="40%" />
 
 ***→**  Zo! Rechte lijnen, maar nog niet in een hoek van 90 graden én ook nog geen middelpunt…*
 
