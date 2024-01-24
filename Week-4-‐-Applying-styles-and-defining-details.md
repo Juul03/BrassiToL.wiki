@@ -3,6 +3,7 @@
 * Making the legend in the right colors of the design
 * Plotting the worldmap
 * Creating timerings in the phylogenetic tree
+* Build the appliction and try to deploy it on Vercel
 
 ## Stylesheet
 Adding the right font, colors and sizes of the fonts used throughout the design, also exporting all the icons
