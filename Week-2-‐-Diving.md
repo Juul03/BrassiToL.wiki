@@ -54,5 +54,6 @@ let uniqueFamilies = [];
 <img src="https://github.com/Juul03/BrassiToL/assets/118166691/9bcadb31-64ca-4bd9-ab5a-f371812df06e" alt="tree with colored supertribes" width="30%"/>
 
 **The phylogenetic tree plotted with the uniqueFamilies as a filter**
+
 <img src="https://github.com/Juul03/BrassiToL/assets/118166691/5aae3c8a-d403-4307-9b72-df19c29f328c" alt="tree with filter unique families" width="30%"/>
 
