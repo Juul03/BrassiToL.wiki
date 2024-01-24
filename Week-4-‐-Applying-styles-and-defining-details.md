@@ -57,7 +57,7 @@ Adding the right font, colors and sizes of the fonts used throughout the design,
 ```
 
 ## Deployment
-We chose to use Vercel for deploying our project, and we were very lucky that our first deployment went smoothly without any errors.
+We chose to use Vercel for deploying our project, and we were very lucky (and professional) that our first deployment went smoothly without any errors.
 
 ![image](https://github.com/Juul03/BrassiToL/assets/118166691/3bfc6de0-7324-47e3-bba7-54e1ff031843)
 
